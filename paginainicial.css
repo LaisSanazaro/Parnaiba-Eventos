@@ -1,0 +1,73 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Fundo da página */
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #f5e6d8, #e6cbb3);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Container principal */
+.container {
+    background-color: #fffaf5;
+    padding: 50px;
+    border-radius: 25px;
+    box-shadow: 0 15px 30px rgba(120, 80, 50, 0.3);
+    text-align: center;
+    max-width: 450px;
+    width: 90%;
+}
+
+/* Cabeçalho */
+header h1 {
+    color: #6b3e26;
+    font-size: 2.5em;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #a3704c;
+    font-size: 1.1em;
+    margin-bottom: 30px;
+}
+
+/* Rodapé */
+footer p {
+    margin: 15px 0;
+    color: #8a5a3b;
+}
+
+/* Links (botões) */
+.inicio a {
+    display: inline-block;
+    background-color: #c89b7b;
+    color: #fffaf5;
+    text-decoration: none;
+    padding: 12px 30px;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: 0.3s;
+    box-shadow: 0 5px 10px rgba(100, 60, 40, 0.3);
+}
+
+/* Hover fofinho */
+.inicio a:hover {
+    background-color: #a06a44;
+    transform: scale(1.05);
+    box-shadow: 0 8px 15px rgba(100, 60, 40, 0.4);
+}
+
+/* Texto final */
+footer p:last-child {
+    margin-top: 25px;
+    font-size: 0.95em;
+    color: #9b6b4a;
+}

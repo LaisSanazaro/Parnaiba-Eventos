@@ -1,0 +1,100 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #f5e6d8, #e6cbb3);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    background-color: #fffaf5;
+    padding: 45px;
+    border-radius: 30px;
+    width: 90%;
+    max-width: 420px;
+    text-align: center;
+    box-shadow: 0 15px 30px rgba(120, 80, 50, 0.3);
+}
+
+/* Cabeçalho */
+header h1 {
+    color: #6b3e26;
+    margin-bottom: 8px;
+    font-size: 2.3em;
+}
+
+header p {
+    color: #a3704c;
+    margin-bottom: 30px;
+}
+
+/* Área do formulário */
+section {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+
+label {
+    color: #7a4a2e;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+input {
+    padding: 12px 15px;
+    border-radius: 20px;
+    border: 2px solid #d9b79a;
+    margin-bottom: 20px;
+    outline: none;
+    background-color: #fff;
+    font-size: 1em;
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: #a06a44;
+    box-shadow: 0 0 5px rgba(160, 106, 68, 0.4);
+}
+
+/* Botões */
+footer p {
+    margin: 15px 0;
+    text-align: center;
+}
+
+footer a {
+    display: inline-block;
+    background-color: #c89b7b;
+    color: #fffaf5;
+    padding: 12px 30px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+    box-shadow: 0 5px 10px rgba(100, 60, 40, 0.3);
+}
+
+footer a:hover {
+    background-color: #a06a44;
+    transform: scale(1.05);
+}
+
+/* Link Criar Conta */
+footer p:last-child a {
+    background-color: transparent;
+    color: #8a5a3b;
+    box-shadow: none;
+}
+
+footer p:last-child a:hover {
+    text-decoration: underline;
+    transform: none;
+}

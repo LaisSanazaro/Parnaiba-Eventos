@@ -1,0 +1,101 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #f5e6d8, #e6cbb3);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    background-color: #fffaf5;
+    padding: 45px;
+    border-radius: 30px;
+    width: 90%;
+    max-width: 450px;
+    text-align: center;
+    box-shadow: 0 15px 30px rgba(120, 80, 50, 0.3);
+}
+
+/* Cabeçalho */
+header h1 {
+    color: #6b3e26;
+    font-size: 2.3em;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #a3704c;
+    margin-bottom: 30px;
+}
+
+/* Formulário */
+section {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+
+label {
+    color: #7a4a2e;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+input {
+    padding: 12px 15px;
+    border-radius: 20px;
+    border: 2px solid #d9b79a;
+    margin-bottom: 20px;
+    outline: none;
+    font-size: 1em;
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: #a06a44;
+    box-shadow: 0 0 6px rgba(160, 106, 68, 0.4);
+}
+
+/* Botão */
+button {
+    background-color: #c89b7b;
+    color: #fffaf5;
+    border: none;
+    padding: 14px;
+    width: 100%;
+    border-radius: 30px;
+    font-size: 1.1em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 10px;
+    box-shadow: 0 5px 10px rgba(100, 60, 40, 0.3);
+}
+
+button:hover {
+    background-color: #a06a44;
+    transform: scale(1.03);
+}
+
+/* Links */
+footer p {
+    margin-top: 15px;
+    text-align: center;
+}
+
+footer a {
+    color: #8a5a3b;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
